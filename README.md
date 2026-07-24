@@ -1,197 +1,116 @@
-<div align="center">
 
 # JERRAT AAKASH RAJ
 
-### Software Engineer
+> **Software Engineer • Backend Developer • AI & Machine Learning Enthusiast**
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=700&lines=Designing.;Developing.;Delivering." />
-
-<br>
-
-> Building software that solves real-world problems through clean architecture, thoughtful design, and continuous learning.
-
-<br>
-
-<a href="https://www.linkedin.com/in/jerrat-aakash-raj-s-a-6b2661290">
-<img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:jerrataakashraj5@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://leetcode.com/u/Jerrat_AakashRaj/">
-<img src="https://img.shields.io/badge/LeetCode-2563EB?style=for-the-badge&logo=leetcode"/>
-</a>
-
-<a href="https://github.com/jerr-at">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=jerr-at&label=Profile+Views&style=flat-square&color=2563EB"/>
-
-</div>
+Passionate about building scalable software, intelligent AI systems, and user-centric applications through clean architecture and thoughtful design.
 
 ---
-# About
 
-```bash
-> whoami
+## 👋 About Me
 
-Jerrat Aakash Raj
+```text
+Name      : Jerrat Aakash Raj
+Location  : Chennai, India
+Role      : Software Engineer
 
-Software Engineer
+Specialization
+--------------
+• Backend Development
+• Full-Stack Development
+• AI & Machine Learning
 
-Java Developer
-
-Spring Boot Enthusiast
-
-Backend Developer
-
-Chennai, India
+Tech Focus
+----------
+Java • Python • Spring Boot • Django
+TensorFlow • React • REST APIs
 ```
 
-I enjoy transforming ideas into scalable software products.
+---
 
-Currently focused on backend engineering, Spring Boot, problem solving,
-and building applications that create meaningful impact.
+## 🚀 Currently
+
+- 🤖 Building AI & Full-Stack Applications
+- 🌱 Learning Spring Boot Microservices & AWS
+- 📊 Exploring Machine Learning & TensorFlow
+- 💻 Solving LeetCode
+- 🏗️ Improving System Design
 
 ---
 
-## Currently
-
-- Building Full Stack Applications
-- Learning Spring Boot Architecture
-- Solving LeetCode
-- Exploring AWS
-- Improving System Design
-
----
-
-# Tech Stack
+# 💻 Tech Stack
 
 ### Languages
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,javascript"/>
-
-</p>
+Java • Python • JavaScript • SQL
 
 ### Backend
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=spring,django,nodejs"/>
-
-</p>
+Spring Boot • Django • Node.js • REST APIs
 
 ### Frontend
 
-<p>
+React • HTML • CSS • Bootstrap
 
-<img src="https://skillicons.dev/icons?i=react,html,css,bootstrap"/>
+### AI / ML
 
-</p>
+TensorFlow • Keras • Pandas • NumPy • Scikit-learn
 
-### Database
+### Databases
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-
-</p>
+MySQL • MongoDB
 
 ### Tools
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode,docker"/>
-
-</p>
+Git • GitHub • Docker • Postman • VS Code • Figma
 
 ---
 
-# Experience
+# 💼 Experience
 
-<table>
-<tr>
+## Software Development Intern
+**Infosys Springboard (Virtual)**
 
-<td width="80">
+**Feb 2026 – Apr 2026**
 
-<img src="https://img.icons8.com/fluency/96/source-code.png" width="55"/>
+- Developed **PrognosAI**, an AI-powered Predictive Maintenance System.
+- Built an end-to-end ML pipeline using TensorFlow and LSTM.
+- Worked with NASA CMAPSS dataset for Remaining Useful Life prediction.
+- Built a Streamlit dashboard for model visualization.
 
-</td>
-
-<td>
+---
 
 ## Software Engineer Intern
+**Nexdha**
 
-**Nexdha** • Chennai, India
+**May 2025 – Jun 2025**
 
-**May 2025 – June 2025**
+- Developed backend modules using Python and Django.
+- Worked with REST APIs and databases.
+- Participated in debugging, testing and deployment.
 
-Built backend modules using **Python**, **Django**, REST APIs and database operations.
+---
 
-Worked on testing, debugging, deployment and collaborative software development.
+# 📜 Licenses & Certifications
 
-</td>
-
-</tr>
-
-</table>
-
-<br>
-
-<table>
-<tr>
-
-<td width="80">
-
-<img src="https://img.icons8.com/fluency/96/figma.png" width="55"/>
-
-</td>
-
-<td>
-
-## UI/UX Design Intern
-
-**GUVI (HCL)**
+### UI/UX Design Internship
+**HCL GUVI**
 
 **Dec 2025 – Mar 2026**
 
-Designed responsive interfaces in **Figma**.
+- High-fidelity UI Design
+- Wireframing
+- Responsive Interfaces
+- Design Systems
+- Figma
 
-Created reusable components, wireframes and high-fidelity prototypes while collaborating with developers.
+---
 
-</td>
-
-</tr>
-
-</table>
-
-<br>
-
-<table>
-<tr>
-
-<td width="80">
-
-<img src="https://img.icons8.com/fluency/96/cloud.png" width="55"/>
-
-</td>
-
-<td>
-
-## ServiceNow Virtual Intern
+### ServiceNow Virtual Internship
 
 **ServiceNow University**
 
 **Mar 2026 – May 2026**
-
-Worked on:
 
 - Flow Designer
 - Workflow Automation
@@ -199,15 +118,9 @@ Worked on:
 - Reporting
 - Platform Administration
 
-</td>
-
-</tr>
-
-</table>
-
 ---
 
-# Career Timeline
+# 📈 Career Timeline
 
 ```text
 2025
@@ -215,244 +128,105 @@ Worked on:
 ├── Software Engineer Intern
 │      Nexdha
 │
-├── UI/UX Design Intern
-│      GUVI (HCL)
+2026
 │
-├── ServiceNow Virtual Intern
+├── Software Development Intern
+│      Infosys Springboard
 │
-└── Preparing for SDE Roles 🚀
+├── UI/UX Internship Certification
+│      HCL GUVI
+│
+├── ServiceNow Virtual Internship Certification
+│
+└── Building AI & Full-Stack Projects 🚀
 ```
 
 ---
 
-# Featured Projects
+# ⭐ Featured Projects
 
-<table>
-<tr>
+## 🤖 PrognosAI (Flagship)
 
-<td width="50%">
+AI-powered Predictive Maintenance System for Remaining Useful Life (RUL) prediction using TensorFlow, LSTM and NASA CMAPSS.
 
-### 🚗 DriveGuard AI
+**Tech:** Python • TensorFlow • Keras • Pandas • NumPy • Scikit-learn • Streamlit
 
-**AI-powered Intelligent Vehicle Monitoring System**
-
-AI-powered monitoring platform that predicts accident risks using real-time vehicle data while providing an intuitive dashboard for users.
-
-**Tech Stack**
-
-`Spring Boot` `React` `Flask` `REST API`
-
-⭐ *Flagship AI Project*
-
-</td>
-
-<td>
-
-<img src="https://placehold.co/500x300/0f172a/ffffff?text=DriveGuard+AI"/>
-
-</td>
-
-</tr>
-</table>
+Repository:
+https://github.com/jerr-at/PrognosAI
 
 ---
 
-<table>
-<tr>
+## 🚗 DriveGuard AI
 
-<td>
+AI-powered Intelligent Vehicle Monitoring System.
 
-<img src="https://placehold.co/500x300/2563eb/ffffff?text=CyberMirror"/>
-
-</td>
-
-<td width="50%">
-
-### 🛡 CyberMirror
-
-**Digital Twin Cybersecurity Simulator**
-
-Interactive cybersecurity simulator built for Gameathon 2026 that helps users understand attacks through hands-on simulations.
-
-**Tech Stack**
-
-`React`
-
-`Django`
-
-`Python`
-
-`MongoDB`
-
-</td>
-
-</tr>
-</table>
+**Tech:** Spring Boot • React • Flask • REST API
 
 ---
 
-<table>
-<tr>
+## 🛡 CyberMirror
 
-<td width="50%">
+Interactive Cybersecurity Simulator.
 
-### 🏛 Convention Hall Booking
-
-**LLM + MCP Powered Booking Assistant**
-
-Smart booking system powered by LLM and Model Context Protocol that automates reservations using conversational AI.
-
-**Tech Stack**
-
-`Python`
-
-`Django`
-
-`LLM`
-
-`MCP`
-
-</td>
-
-<td>
-
-<img src="https://placehold.co/500x300/111827/ffffff?text=Convention+Hall"/>
-
-</td>
-
-</tr>
-</table>
+**Tech:** React • Django • Python • MongoDB
 
 ---
 
-<table>
-<tr>
+## 🏛 Convention Hall Booking
 
-<td>
+LLM + MCP Powered Booking Assistant.
 
-<img src="https://placehold.co/500x300/2563eb/ffffff?text=beKind"/>
-
-</td>
-
-<td width="50%">
-
-### ❤️ beKind
-
-**UPI Donation Platform**
-
-Donation platform that enables users to contribute via UPI while displaying donations in real time through a live donor wall.
-
-**Tech Stack**
-
-`Python`
-
-`Django`
-
-`SQLite`
-
-</td>
-
-</tr>
-</table>
+**Tech:** Python • Django • LLM • MCP
 
 ---
 
-<table>
-<tr>
+## ❤️ beKind
 
-<td width="50%">
+UPI Donation Platform.
 
-### 📚 Library Management System
-
-Desktop application built using Java implementing OOP principles with issue/return management and member administration.
-
-**Tech Stack**
-
-`Java`
-
-`OOP`
-
-</td>
-
-<td>
-
-<img src="https://placehold.co/500x300/0f172a/ffffff?text=Library+Management"/>
-
-</td>
-
-</tr>
-</table>
+**Tech:** Python • Django • SQLite
 
 ---
 
-## More Projects
+## 📚 Library Management System
+
+Desktop application developed using Java and OOP.
+
+---
+
+# 📂 More Projects
 
 | Project | Description |
 |---------|-------------|
-| 🎨 Job Portal UI | Complete UI/UX Design in Figma |
-| 🛒 E-Commerce UI | Responsive shopping application design |
-| 🤖 Django Chatbot | NLP-based chatbot for user assistance |
+| Job Portal UI | End-to-end UI/UX design in Figma |
+| E-Commerce UI | Responsive shopping UI |
+| Django Chatbot | NLP-based chatbot |
 
 ---
 
-# GitHub Dashboard
+# 📊 GitHub Stats
 
-<div align="center">
+> Replace profile links if needed.
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=jerr-at&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"/>
+![Stats](https://github-readme-stats.vercel.app/api?username=jerr-at&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jerr-at&layout=compact&hide_border=true&theme=transparent"/>
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jerr-at&layout=compact&theme=tokyonight&hide_border=true)
 
-</div>
+![Streak](https://streak-stats.demolab.com?user=jerr-at&theme=tokyonight&hide_border=true)
 
-<br>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=jerr-at&theme=transparent&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jerr-at&theme=github-compact&hide_border=true"/>
-
-</div>
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=jerr-at&theme=tokyo-night&hide_border=true)
 
 ---
 
-# Let's Connect
+# 📫 Contact
 
-<div align="center">
-
-<a href="mailto:jerrataakashraj5@gmail.com">
-<img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/jerrat-aakash-raj-s-a-6b2661290">
-<img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://leetcode.com/u/Jerrat_AakashRaj/">
-<img src="https://img.shields.io/badge/LeetCode-2563EB?style=for-the-badge&logo=leetcode"/>
-</a>
-
-<a href="https://github.com/jerr-at">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
+- LinkedIn: https://www.linkedin.com/in/jerrat-aakash-raj-s-a-6b2661290
+- GitHub: https://github.com/jerr-at
+- LeetCode: https://leetcode.com/u/Jerrat_AakashRaj/
+- Email: jerrataakashraj5@gmail.com
 
 ---
-
-<div align="center">
 
 ### Designing. Developing. Delivering.
 
-<sub>
-Built with ❤️ by Jerrat Aakash Raj
-</sub>
-
-</div>
+Built with ❤️ by Jerrat Aakash Raj.
